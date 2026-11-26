@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Lokale Datenbank & Papierkorb
+chroma_db/
+.redudata_trash/
+
+# Umgebungsvariablen & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
