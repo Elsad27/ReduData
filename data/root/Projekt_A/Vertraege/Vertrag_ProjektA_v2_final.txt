@@ -1,0 +1,6 @@
+Rahmenvertrag Projekt A (Version 2 - Final, Stand: 10.11.2026)
+        Auftraggeber: Musterbau GmbH | Projektleiter: Markus Müller
+        Gesamtbudget: 145.000 EUR netto (Erhöhung um 25.000 EUR wegen Zusatzmodul Sicherheit).
+        Geplanter Projektabschluss (Meilenstein Final): 30.04.2027 (um 1 Monat verschoben).
+        Lieferumfang: Automatisierte Dokumentenanalyse, lokale Datenbankanbindung und Papierkorb-Schutz.
+        Zahlungsziel: 14 Tage nach Rechnungsstellung.

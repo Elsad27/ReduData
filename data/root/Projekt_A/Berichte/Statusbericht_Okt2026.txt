@@ -1,0 +1,5 @@
+Statusbericht Projekt A – Oktober 2026
+        Fortschritt: 40 % der Meilensteine erreicht.
+        Offene Risiken: Noch keine finale Entscheidung zur Vektordatenbank getroffen.
+        Nächster Schritt: Architektur-Workshop am 12.11.2026.
+        Verantwortlich: Markus Müller.

@@ -1,0 +1,5 @@
+Statusbericht Projekt A – November 2026
+    Fortschritt: 65 % der Meilensteine erreicht.
+    Offene Risiken: Unterschiedliche Dateiformate (PDF, DOCX, TXT) in den Fachabteilungen.
+    Nächster Schritt: Pilotbetrieb mit dem Projektteam ab KW 50.
+    Verantwortlich: Markus Müller.

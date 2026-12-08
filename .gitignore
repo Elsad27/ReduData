@@ -1,15 +1,24 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
 venv/
 .venv/
+env/
 
-# Lokale Datenbank & Papierkorb
+# Lokale Datenbank, Docker-Cache & Papierkorb
 chroma_db/
+container_cache/
 .redudata_trash/
 
-# Umgebungsvariablen & IDE
+# Umgebungsvariablen & Logs
 .env
+*.log
+
+# IDE & Betriebssystem
 .vscode/
 .idea/
 .DS_Store
+Thumbs.db
