@@ -48,7 +48,8 @@ def get_llm() -> ChatOllama:
     return ChatOllama(
         model=config.LLM_MODEL,
         base_url=config.OLLAMA_HOST,
-        num_ctx=8192,
+        num_ctx=4096,
+        num_predict=400,
         temperature=0.1,  # niedrig für faktengetreue Berichte ohne Halluzinationen
     )
 
