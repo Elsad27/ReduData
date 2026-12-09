@@ -1,0 +1,5 @@
+Technische Spezifikation Projekt B - ERP-Schnittstelle
+Datenformat: JSON über HTTPS mit OAuth2-Authentifizierung.
+Synchronisationsintervall: Alle 15 Minuten für Auftrags- und Bestandsdaten.
+Verfügbarkeit: Mindestens 99,5% im Regelbetrieb (Montag bis Freitag, 06:00 - 20:00 Uhr).
+Datenschutz: Alle Belegdaten verbleiben auf internen Servern im Rechenzentrum Stuttgart.

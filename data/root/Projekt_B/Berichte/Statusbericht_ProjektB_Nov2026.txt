@@ -1,0 +1,7 @@
+Statusbericht Projekt B - ERP-Anbindung (Stand: 20.11.2026)
+Projektleitung: Sarah Becker
+Gesamtbudget: 85.000 EUR netto, bisher abgerufen: 34.000 EUR (40%).
+Geplanter Go-Live: 15.06.2027.
+Aktueller Fortschritt: REST-Schnittstelle zum Warenwirtschaftssystem erfolgreich getestet.
+Offenes Risiko: Lieferverzug beim externen Dienstleister für das Rechte- und Rollenkonzept.
+Nächster Meilenstein: Integrationstest in der Staging-Umgebung am 18.01.2027.
